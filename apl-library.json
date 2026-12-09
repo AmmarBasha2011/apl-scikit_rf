@@ -1,20 +1,20 @@
 {
-  "name": "scikit_rf",
-  "package": "scikit-rf",
-  "version": "1.0.0",
-  "title": "مكتبة scikit_rf — مكتبة skrf للغة APL للغة APL",
-  "description": "مكتبة skrf للغة APL. كلمات عربية للغة APL تلف حزمة skrf.",
-  "entry": "scikit_rf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scikit-rf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scikit_rf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scikit_rf"
+ "name": "scikit_rf",
+ "package": "scikit-rf",
+ "version": "1.0.0",
+ "title": "مكتبة scikit_rf للغة APL",
+ "description": "مكتبة skrf للغة APL. كلمات عربية للغة APL تلف حزمة skrf.",
+ "entry": "scikit_rf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scikit-rf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scikit_rf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scikit_rf"
 }
